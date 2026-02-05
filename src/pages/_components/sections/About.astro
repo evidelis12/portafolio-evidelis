@@ -1,0 +1,56 @@
+---
+import userData from "../../shared/Data/userData.json";
+
+const { about } = userData;
+
+// Más general y honesto (gustos + enfoque), sin sonar a “lista de features”
+const enjoy = [
+  { k: "Frontend", v: "Interfaces limpias, rápidas y fáciles de usar." },
+  { k: "UI/Detalle", v: "Componentes consistentes, spacing, tipografía y accesibilidad básica." },
+  { k: "Datos", v: "Conectar APIs y presentar información de forma clara (sin complicar al usuario)." },
+  { k: "Calidad", v: "Depurar, mejorar estados/carga/errores y dejar el flujo estable." },
+];
+
+const focusNow = ["React", "JavaScript", "Node.js", "Express", "MySQL", "Git/GitHub"];
+---
+
+<section id="about" class="w-full py-24 px-6">
+  <div class="max-w-5xl mx-auto">
+    <h2 class="text-4xl font-bold">{about.title}</h2>
+    <p class="mt-4 text-lg opacity-80">{about.p1}</p>
+    <p class="mt-4 text-lg opacity-80">{about.p2}</p>
+
+    <div class="mt-10 grid md:grid-cols-2 gap-6">
+      {/* Cambia “Lo que me gusta construir” -> “Lo que disfruto del desarrollo” */}
+      <div class="rounded-2xl border p-6 shadow-sm">
+        <h3 class="text-xl font-semibold">Lo que disfruto del desarrollo</h3>
+
+        <dl class="mt-5 space-y-4">
+          {enjoy.map((item) => (
+            <div class="flex gap-4">
+              <dt class="text-xs uppercase tracking-wide opacity-60 w-20 flex-none">
+                {item.k}
+              </dt>
+              <dd class="text-base opacity-80 leading-relaxed">{item.v}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+
+      {/* Enfoque actual */}
+      <div class="rounded-2xl border p-6 shadow-sm">
+        <h3 class="text-xl font-semibold">En qué me enfoco ahora</h3>
+        <p class="mt-4 opacity-80 leading-relaxed">
+          Seguir creciendo como desarrolladora web, fortaleciendo buenas prácticas, trabajando en equipo
+          y construyendo proyectos donde el frontend tenga un impacto real en la experiencia del usuario.
+        </p>
+
+        <div class="mt-6 flex flex-wrap gap-2">
+          {focusNow.map((t) => (
+            <span class="rounded-full border px-4 py-2 text-sm">{t}</span>
+          ))}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

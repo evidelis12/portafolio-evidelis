@@ -1,0 +1,32 @@
+{
+  "uvilor": {
+    "title": "UVILOR — Monitoreo y control de pesaje (leche cruda)",
+    "company": "UVILOR S.A.",
+    "role": "Desarrollo frontend (principal) + apoyo en integración",
+    "summary": "Módulo web para monitorear el pesaje en planta: consulta de históricos, filtros, gráficas y alertas operativas.",
+    "tech": ["React", "JavaScript", "Node.js", "Express", "MySQL", "Git", "APIs REST"],
+    "highlights": {
+      "ui": [
+        "Diseño de pantallas y componentes reutilizables",
+        "Filtros avanzados (planta, ruta, cupo, fechas)",
+        "Tabla de alertas por severidad y vista de detalle en modal"
+      ],
+      "data": [
+        "Gráficas interactivas (movimiento/variaciones)",
+        "Consumo de APIs y manejo de estados/carga/errores",
+        "Pruebas, depuración y mejoras de rendimiento"
+      ]
+    },
+    "result": [
+      "Facilitó el monitoreo y análisis del pesaje en planta.",
+      "Ayudó a reducir trabajo manual al centralizar consultas y alertas.",
+      "Mejoró la toma de decisiones operativas con datos históricos."
+    ],
+    "images": [
+      "/images/filtros.jpg",
+      "/images/graficas.jpg",
+      "/images/alertas-panel.jpg",
+      "/images/alertas-modal.jpg"
+    ]
+  }
+}

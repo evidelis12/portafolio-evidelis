@@ -1,0 +1,13 @@
+---
+const { label, href, download } = Astro.props;
+---
+
+<a
+  class="rounded-xl px-3 py-2 bg-black text-white"
+  href={href}
+  target="_blank"
+  rel="noreferrer"
+  {...(download ? { download } : {})}
+>
+  {label}
+</a>

@@ -1,0 +1,230 @@
+---
+const project = {
+  title: "UVILOR — Monitoreo y control de pesaje (leche cruda)",
+  company: "UVILOR S.A.",
+  role: "Desarrollo de módulo web (Frontend + integración)",
+
+
+  intro:
+    "Módulo web integrado al sistema de pesaje de UVILOR S.A. para la visualización de entregas, análisis histórico y monitoreo de variaciones en el volumen de leche cruda por proveedor y ruta.",
+
+  
+  whatIDid: [
+    "Diseñé e implementé la interfaz del módulo enfocada en rapidez de consulta y claridad visual.",
+    "Integré el consumo de APIs/servicios para cargar históricos, actualizar gráficas y activar alertas.",
+  ],
+
+
+  features: [
+    { k: "Filtros", v: "Planta, ruta, cupo/proveedor y fechas (históricos y comparación)" },
+    { k: "Gráficas", v: "Intervalos: diario, semanal, quincenal y mensual (actualización dinámica)" },
+    { k: "Alertas", v: "Variación vs promedio + tendencias sostenidas (monitoreo automático)" },
+    { k: "Panel", v: "Severidad + detalle con métricas clave (validación rápida)" },
+  ],
+
+  tech: ["React", "JavaScript", "Node.js", "Express", "MySQL", "Chart.js", "Git", "APIs REST"],
+
+
+  testing: [
+    "Pruebas funcionales de filtros, consultas y renderizado de gráficas con datos reales.",
+    "Validación de reglas de alertas y manejo de estados/casos sin registros.",
+  ],
+
+  results: [
+    "Monitoreo más ágil del comportamiento de proveedores/cupos en planta.",
+    "Menos revisión manual al centralizar consulta, gráficas y alertas.",
+    "Detección temprana de variaciones/tendencias para apoyar decisiones operativas.",
+  ],
+};
+
+const gallery = [
+  { src: "/images/filtros.jpg", alt: "Filtros (planta, ruta, cupo y fechas)" },
+  { src: "/images/graficas.jpg", alt: "Gráficas de movimiento — volumen y variaciones" },
+  { src: "/images/alertas.jpg", alt: "Alertas de monitoreo" },
+  { src: "/images/alertas-panel.jpg", alt: "Panel de alertas por severidad (altas, medias, bajas)" },
+  { src: "/images/detallesdealerta.jpg", alt: "Detalles de cada alerta" },
+  { src: "/images/alertas-modal.jpg", alt: "Notificaciones en el sistema" },
+];
+---
+
+<section id="proyectos" class="w-full px-6 md:px-12 lg:px-20 py-12">
+  <div class="max-w-6xl mx-auto">
+    <header class="mb-8">
+      <h2 class="text-3xl font-bold">Proyecto</h2>
+      <p class="mt-2 text-gray-600">Proyecto real en el que participé<div class=""></div></p>
+    </header>
+
+    <article class="rounded-2xl border border-black/10 p-6 md:p-8">
+      <div class="flex flex-col lg:flex-row gap-10">
+        {}
+        <div class="lg:w-1/2">
+          <h3 class="text-2xl font-bold leading-tight">{project.title}</h3>
+          <p class="mt-2 text-sm text-gray-600">
+            {project.company} · {project.role}
+          </p>
+
+          {}
+          <p class="mt-5 text-sm text-gray-800 leading-relaxed">
+            {project.intro}
+          </p>
+
+          {}
+          <h4 class="mt-8 text-sm font-semibold uppercase tracking-wide text-gray-500">Qué hice</h4>
+          <ul class="mt-3 space-y-2">
+            {project.whatIDid.map((item) => (
+              <li class="flex gap-3 text-sm text-gray-800 leading-relaxed">
+                <span class="mt-2 h-1.5 w-1.5 rounded-full bg-black/50 flex-none"></span>
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+
+          {}
+          <h4 class="mt-8 text-sm font-semibold uppercase tracking-wide text-gray-500">Funcionalidades clave</h4>
+          <div class="mt-3 space-y-3">
+            {project.features.map((f) => (
+              <div class="flex gap-4">
+                <span class="text-xs uppercase tracking-wide text-gray-500 w-20 flex-none">
+                  {f.k}
+                </span>
+                <p class="text-sm text-gray-800 leading-relaxed">{f.v}</p>
+              </div>
+            ))}
+          </div>
+
+          {}
+          <h4 class="mt-8 text-sm font-semibold uppercase tracking-wide text-gray-500">Tecnologías</h4>
+          <div class="mt-3 flex flex-wrap gap-2">
+            {project.tech.map((t) => (
+              <span class="text-xs px-3 py-1 rounded-full border border-black/15">
+                {t}
+              </span>
+            ))}
+          </div>
+
+          {}
+          <h4 class="mt-8 text-sm font-semibold uppercase tracking-wide text-gray-500">Pruebas</h4>
+          <div class="mt-3 flex flex-wrap gap-2">
+            {project.testing.map((t) => (
+              <span class="text-xs px-3 py-1 rounded-full border border-black/15 bg-black/[0.02]">
+                {t}
+              </span>
+            ))}
+          </div>
+
+          {}
+          <h4 class="mt-8 text-sm font-semibold uppercase tracking-wide text-gray-500">Resultados</h4>
+          <ul class="mt-3 space-y-2">
+            {project.results.map((r) => (
+              <li class="flex gap-3 text-sm text-gray-800 leading-relaxed">
+                <span class="mt-2 h-1.5 w-1.5 rounded-full bg-black/50 flex-none"></span>
+                <span>{r}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        {}
+        <div class="lg:w-1/2">
+          <div class="flex items-end justify-between gap-3">
+            <h4 class="text-lg font-semibold">Sistema de monitoreo</h4>
+            <p class="text-sm text-gray-500">{gallery.length} imágenes</p>
+          </div>
+
+          <p class="mt-2 text-sm text-gray-600">Haz clic para verlas.</p>
+
+          <div class="mt-4 grid grid-cols-2 gap-3">
+            {gallery.map((img, idx) => (
+              <button
+                type="button"
+                class="group rounded-xl border border-black/10 overflow-hidden bg-white"
+                data-open="lightbox"
+                data-src={img.src}
+                data-alt={img.alt}
+                aria-label={`Abrir imagen ${idx + 1}`}
+              >
+                <div class="aspect-video w-full bg-gray-50 flex items-center justify-center">
+                  <img
+                    src={img.src}
+                    alt={img.alt}
+                    class="w-full h-full object-contain p-2 transition-transform duration-200 group-hover:scale-[1.02]"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="px-3 py-2 text-left">
+                  <p class="text-xs text-gray-600 line-clamp-2">{img.alt}</p>
+                </div>
+              </button>
+            ))}
+          </div>
+        </div>
+      </div>
+    </article>
+
+    {}
+    <dialog id="lightbox" class="backdrop:bg-black/70 rounded-2xl p-0 w-[min(980px,92vw)]">
+      <div class="bg-white rounded-2xl overflow-hidden">
+        <div class="flex items-center justify-between px-4 py-3 border-b border-black/10">
+          <p id="lightboxTitle" class="text-sm font-semibold">Vista previa</p>
+          <form method="dialog">
+            <button class="rounded-lg px-3 py-1 border border-black/15 text-sm">Cerrar</button>
+          </form>
+        </div>
+
+        <div class="p-4">
+          <div class="w-full bg-gray-50 rounded-xl border border-black/10 overflow-hidden">
+            <div class="w-full max-h-[75vh] flex items-center justify-center">
+              <img id="lightboxImg" src="" alt="" class="w-full h-full object-contain" />
+            </div>
+          </div>
+          <p id="lightboxCaption" class="mt-3 text-sm text-gray-700"></p>
+        </div>
+      </div>
+    </dialog>
+
+    <script>
+      const dlg = document.getElementById("lightbox");
+      const img = document.getElementById("lightboxImg");
+      const cap = document.getElementById("lightboxCaption");
+      const title = document.getElementById("lightboxTitle");
+
+      if (
+        !(dlg instanceof HTMLDialogElement) ||
+        !(img instanceof HTMLImageElement) ||
+        !(cap instanceof HTMLElement) ||
+        !(title instanceof HTMLElement)
+      ) {
+        console.error("Lightbox: elementos no encontrados");
+      } else {
+        document.addEventListener("click", (e) => {
+          const target = e.target;
+          if (!(target instanceof HTMLElement)) return;
+
+          const btn = target.closest('[data-open="lightbox"]');
+          if (!(btn instanceof HTMLElement)) return;
+
+          const src = btn.getAttribute("data-src") ?? "";
+          const alt = btn.getAttribute("data-alt") ?? "Captura del sistema";
+          if (!src) return;
+
+          img.src = src;
+          img.alt = alt;
+          cap.textContent = alt;
+          title.textContent = "Captura del sistema";
+          dlg.showModal();
+        });
+
+        dlg.addEventListener("click", (e) => {
+          const rect = dlg.getBoundingClientRect();
+          const inDialog =
+            e.clientX >= rect.left &&
+            e.clientX <= rect.right &&
+            e.clientY >= rect.top &&
+            e.clientY <= rect.bottom;
+
+          if (!inDialog) dlg.close();
+        });
+      }
+    </script>
+  </div>
+</section>

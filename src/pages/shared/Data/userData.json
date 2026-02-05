@@ -1,0 +1,11 @@
+{
+  "name": "Evidelis González",
+  "shortDesc": "Desarrolladora de Software Junior",
+  "location": "Panamá",
+  "availability": true,
+  "about": {
+    "title": "Sobre mí",
+    "p1": "Soy desarrolladora junior enfocada en crear interfaces claras y funcionales. Me gusta el frontend y el cuidado de los detalles: componentes consistentes, buen layout y una experiencia fácil para el usuario.",
+    "p2": "También disfruto conectar datos desde APIs y presentarlos de forma clara. Busco seguir creciendo en frontend y backend, aprendiendo buenas prácticas y trabajando en equipo."
+  }
+}

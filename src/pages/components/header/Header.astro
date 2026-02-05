@@ -1,0 +1,14 @@
+---
+import NavMenu from "./NavMenu.astro";
+import menuData from "./menuData.json"
+import Button from "../../shared/components/Button.astro";
+---
+
+<header class="header flex items-center justify-between w-full py-4 px-20 shadow">
+    <p class="header-logo font-bold text-xl"></p>
+    <div class="header-container flex gap-6 items-center">
+        <NavMenu {menuData}/>
+   <Button label="Descargar CV" href="/docs/cv-evidelisgonzalez.pdf" />
+
+</div>
+</header>

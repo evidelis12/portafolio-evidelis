@@ -1,0 +1,89 @@
+---
+import userData from "../../shared/Data/userData.json";
+
+const email = "evidelisg12@gmail.com";
+const phone = "+50768391407"; 
+const phoneLabel = "+507 6839-1407";
+---
+
+<section id="contacto" class="max-w-6xl mx-auto px-6 py-20">
+  <header class="mb-10">
+    <h2 class="text-3xl font-bold">Contacto</h2>
+    <p class="mt-2 text-lg opacity-80">
+      ¿Tienes una oportunidad o proyecto? Con gusto podemos conversar.
+    </p>
+  </header>
+
+  <div class="grid gap-6 md:grid-cols-2">
+
+    <article class="border rounded-2xl p-6 shadow-sm">
+      <h3 class="text-xl font-semibold">Email</h3>
+      <p class="mt-2">Escríbeme directamente:</p>
+      <a class="underline mt-3 inline-block" href={`mailto:${email}`}>
+        {email}
+      </a>
+    </article>
+
+
+    <article class="border rounded-2xl p-6 shadow-sm">
+      <h3 class="text-xl font-semibold">WhatsApp</h3>
+      <p class="mt-2">Respuesta rápida por WhatsApp:</p>
+
+      <a
+        class="underline mt-3 inline-block"
+        target="_blank"
+        rel="noopener noreferrer"
+        href={`https://wa.me/${phone.replace("+", "")}?text=Hola%20Evidelis,%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20conversar%20contigo.`}
+      >
+        {phoneLabel}
+      </a>
+    </article>
+
+
+    <article class="border rounded-2xl p-6 shadow-sm md:col-span-2">
+      <h3 class="text-xl font-semibold">Redes profesionales</h3>
+      <p class="mt-2 opacity-80">
+        También puedes encontrarme en:
+      </p>
+
+      <div class="mt-4 flex gap-6 items-center">
+       
+        <a
+          href="https://github.com/evidelis12"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex items-center gap-2 text-gray-800 hover:text-black transition"
+        >
+          <iconify-icon
+            icon="akar-icons:github-fill"
+            width="26"
+            height="26"
+          ></iconify-icon>
+          <span class="text-sm font-medium">GitHub</span>
+        </a>
+
+        
+        <a
+          href="https://www.linkedin.com/in/evidelis-gonz%C3%A1lez-436a78374/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex items-center gap-2 text-gray-800 hover:text-black transition"
+        >
+          <iconify-icon
+            icon="mdi:linkedin"
+            width="26"
+            height="26"
+          ></iconify-icon>
+          <span class="text-sm font-medium">LinkedIn</span>
+        </a>
+      </div>
+    </article>
+
+ 
+    <article class="border rounded-2xl p-6 shadow-sm md:col-span-2">
+      <h3 class="text-xl font-semibold">Ubicación</h3>
+      <p class="mt-2">{userData.location}</p>
+    </article>
+  </div>
+</section>
+

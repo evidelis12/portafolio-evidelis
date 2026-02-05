@@ -1,0 +1,21 @@
+---
+import HeroContent from "./HeroContent.astro";
+import SocialLinks from "../../shared/components/SocialLinks.astro";
+import userData from "../../shared/Data/userData.json";
+---
+
+<section
+  id="inicio"
+  class="hero flex items-center justify-center w-full h-screen"
+>
+  <div class="flex flex-col gap-6 items-start">
+    <HeroContent
+      name={userData.name}
+      shortDesc={userData.shortDesc}
+      location={userData.location}
+      availability={userData.availability}
+    />
+
+    <SocialLinks />
+  </div>
+</section>
